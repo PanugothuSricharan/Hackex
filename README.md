@@ -1,93 +1,109 @@
-ī---
-
 # Online Coding Platform
 
 ## Overview
-Welcome to the **Online Coding Platform**—your gateway to mastering full-stack development! This platform empowers users to write, execute, and practice coding in a dynamic and competitive environment. Whether you’re honing your skills in the Coding Playground, tackling challenges in the Coding Arena, or battling it out in the Coding Battleground, this platform has you covered.
 
-## Features
+Welcome to the **Online Coding Platform**—a comprehensive ecosystem designed to accelerate your journey toward full-stack mastery. This system provides a robust environment where developers can write, compile, and refine their code. Whether you are experimenting in the **Playground**, sharpening your logic in the **Arena**, or competing against peers in the **Battleground**, this platform offers the tools you need to succeed.
 
-### 1. Coding Playground
-A space where users can experiment with code.
-- **Code Editor**: Supports coding in a compiled language.
-- **Execution**: Run code with custom inputs.ī
-- **Output & Metrics**: View errors and outputs.
+## Core Modules
 
-### 2. Coding Arena
-A hub for practicing coding problems.
-- **Problem Solving**: Solve problems available on the platform.
-- **Problem Upload**: Users can upload custom problems, including descriptions, constraints, and test cases.
+### 1\. Code Playground
 
-### 3. Coding Battleground
-A competitive arena for coding contests.
-- **Real-time Contests**: Users can participate in ongoing contests.
-- **Leaderboards**: View real-time standings during contests.
-- **Custom Contests**: Any user can create and host their own contests.
+A dedicated sandbox for open experimentation.
 
-## Key Considerations
+  - **Integrated Editor**: Write code in supported compiled languages.
+  - **Custom Execution**: Run programs against user-defined inputs.
+  - **Instant Feedback**: View compilation errors and execution outputs in real-time.
 
-### 1. Performance and Scalability
-- **Resource Utilization**: Efficiently manage server resources such as CPU and Memory.
-- **Scalability**: Handle a growing number of users seamlessly.
+### 2\. Practice Arena
 
-### 2. Security and Resiliency
-- **Compiler of our Own**: To increase security and scalability, we created our own compiler for different languages.
+The central hub for algorithmic skill-building.
 
-### 3. User Experience
-- **Intuitive Interface**: Designed for ease of use, even for first-time users.
-- **Customization**: Users can set their preferences for language, shortcuts, and formatting.
+  - **Problem Library**: Access and solve a wide range of coding challenges.
+  - **Content Contribution**: Users can upload custom problems complete with descriptions, constraints, and test cases.
+
+### 3\. Battleground
+
+A competitive zone for high-stakes coding.
+
+  - **Live Contests**: Participate in scheduled coding competitions.
+  - **Dynamic Leaderboards**: Track standings and rankings in real-time.
+  - **Host Tournaments**: Functionality for any user to create and manage their own contests.
+
+## System Architecture Highlights
+
+### 1\. Scalability & Efficiency
+
+  - **Resource Management**: Optimized to handle CPU and memory usage efficiently.
+  - **High Concurrency**: Architected to support a growing user base without performance degradation.
+
+### 2\. Security & Isolation
+
+  - **Custom Sandbox Compiler**: To ensure safety and reliability, we developed a proprietary compiler that executes code in a secure, isolated environment.
+
+### 3\. User-Centric Design
+
+  - **Intuitive UI**: Built for accessibility, ensuring a smooth experience for beginners and pros alike.
+  - **Personalization**: Customizable settings for editor themes, shortcuts, and code formatting.
 
 ## Additional Features
-- **Syntax Highlighting & Auto-completion**: Enhance the coding experience with a responsive and intelligent editor.
-- **User Profiles**: Track progress with statistics like problems solved, accuracy, streaks, achievements, and badges.
-- **Multiple Languages**: Users can code and compile in multiple languages.
-- **User Statistics**: Analyze performance on the platform.
-- **Competitive Programming**: Compete with fellow programmers to improve performance.
-- **Input / Output File Uploads and Downloads**: Upload test cases as a file and download the outputs.
-- **Custom Contest Creation**: Create custom contests.
-- **Customization Options**: Configure coding environment settings.
-- **Global Leaderboards**: Showcase the top performers across the platform.
-- **Dark Mode**: A visually appealing dark theme for comfortable coding.
 
-## Why Choose This Platform?
-This platform is not just functional but also enjoyable to use. It blends high performance, robust security, and a seamless user experience to create a coding environment that you’ll love. Every feature has been thoughtfully designed to ensure that your journey from a beginner to a full-stack developer is both challenging and rewarding.
+  - **Smart Editor**: Features syntax highlighting and auto-completion for a streamlined coding experience.
+  - **Comprehensive Profiles**: Track your growth with detailed statistics, including streaks, accuracy, achievements, and badges.
+  - **Multi-Language Support**: Compile and run code in various programming languages.
+  - **File I/O Support**: Upload input files for testing and download resulting output files.
+  - **Global Rankings**: Compare your performance against top developers worldwide.
+  - **Dark Mode**: A sleek, eye-friendly dark theme for extended coding sessions.
+
+## Why Use This Platform?
+
+We bridge the gap between functionality and user experience. By combining high-performance execution with strict security protocols, we have created an environment that is both safe and responsive. Every feature is crafted to make the path from novice to expert developer engaging, challenging, and rewarding.
 
 ## Getting Started
 
-### Installation Steps
+Follow these steps to set up the project locally.
 
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/yourusername/online-coding-platform.git
-   cd online-coding-platform
-   ```
+### Installation Guide
 
-2. **Install Dependencies**
-   Navigate to both the frontend and backend directories and install the required dependencies.
-   ```bash
-   cd hackex-client
-   npm install
-   cd ../hackex-server
-   npm install
-   cd ../hackex-compiler
-   npm install
-   ```
+1.  **Clone the Repository**
 
-3. **Run the Backend Server**
-   In the `hackex-server` and `hackex-compiler` directory, start the server and compiler:
-   ```bash
-   npm start
-   ```
+    ```bash
+    git clone https://github.com/yourusername/online-coding-platform.git
+    cd online-coding-platform
+    ```
 
-6. **Run the Frontend Server**
-   Open a new terminal, navigate to the `hackex-client` directory, and start the React development server:
-   ```bash
-   npm run dev
-   ```
+2.  **Install Dependencies**
+    Navigate to the client, server, and compiler directories to install necessary packages.
 
-7. **Access the Platform**
-   Open your browser and navigate to `http://localhost:5173` to start using the platform.
-   The server runs at `http://localhost:3000`.
-   The compiler runs at `https://localhost:8000`.
+    ```bash
+    cd hackex-client
+    npm install
+    cd ../hackex-server
+    npm install
+    cd ../hackex-compiler
+    npm install
+    ```
 
- 
+3.  **Launch Backend Services**
+    Start the main server and the compiler service (run these in separate terminals):
+
+    ```bash
+    # In hackex-server directory
+    npm start
+
+    # In hackex-compiler directory
+    npm start
+    ```
+
+4.  **Launch the Frontend**
+    Open a new terminal, navigate to the client folder, and start the application:
+
+    ```bash
+    cd hackex-client
+    npm run dev
+    ```
+
+5.  **Access the Application**
+
+      * **Frontend**: Open `http://localhost:5173` in your browser.
+      * **Main Server**: Running at `http://localhost:3000`.
+      * **Compiler Service**: Running at `http://localhost:8000`.
